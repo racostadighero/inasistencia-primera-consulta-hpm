@@ -41,28 +41,28 @@ grafico_puntos <- function(t, var, titulo, subtitulo, destacar = NULL) {
 
 g1 <- grafico_puntos(t_fonasa |> mutate(tramo_fonasa = factor(tramo_fonasa, levels = rev(levels(tramo_fonasa)))),
                      "tramo_fonasa",
-                     "A menor ingreso, más inasistencia",
+                     "",
                      "Inasistencia según tramo de FONASA (A = menores ingresos)",
                      destacar = "A")
 guardar(g1, "02_nsp_tramo_fonasa")
 
 g2 <- grafico_puntos(t_terr |> mutate(territorio = factor(territorio, levels = rev(levels(territorio)))),
                      "territorio",
-                     "Palena casi duplica la inasistencia de Puerto Montt",
+                     "",
                      "Inasistencia según territorio de residencia",
                      destacar = "Palena")
 guardar(g2, "02_nsp_territorio")
 
 g3 <- grafico_puntos(t_edad |> mutate(grupo_edad = factor(grupo_edad, levels = c("0-14", "15-29", "30-44", "45-59", "60-74", "75+"))),
                      "grupo_edad",
-                     "Niños y jóvenes faltan más",
+                     "",
                      "Inasistencia según grupo de edad (años)",
                      destacar = c("0-14", "15-29"))
 guardar(g3, "02_nsp_edad")
 
 g4 <- grafico_puntos(t_esp |> mutate(especialidad = factor(especialidad, levels = rev(especialidad))),
                      "especialidad",
-                     "La inasistencia cambia mucho entre especialidades",
+                     "",
                      "Especialidades con 200 o más primeras consultas",
                      destacar = head(t_esp$especialidad, 3)) +
   theme(axis.text.y = element_text(size = 9.5))

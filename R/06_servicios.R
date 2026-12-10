@@ -110,7 +110,7 @@ g_nsp <- ggplot(t_ss, aes(x = pct_nsp, y = forcats::fct_rev(servicio), colour = 
             vjust = -1.2, size = 3.6, show.legend = FALSE) +
   scale_colour_manual(values = COLORES_SS, guide = "none") +
   scale_x_continuous(labels = \(x) paste0(fmt(x, 0), " %"), limits = c(0, NA)) +
-  labs(title = "Chiloé y Osorno faltan lo mismo que el Reloncaví",
+  labs(title = "",
        subtitle = "Inasistencia a la primera consulta en el Hospital de Puerto Montt según servicio de salud de residencia",
        x = "Inasistencia (IC 95 %)", y = NULL, caption = FUENTE) +
   tema
@@ -150,7 +150,7 @@ g_tasa <- ggplot(t_pct, aes(x = pct, y = especialidad, fill = servicio)) +
   scale_x_continuous(labels = \(x) paste0(fmt(100 * x, 0), " %"), breaks = seq(0, 1, 0.25),
                      expand = expansion(mult = c(0, 0.1))) +
   coord_cartesian(clip = "off") +
-  labs(title = "La oferta del hospital la usa sobre todo el Reloncaví",
+  labs(title = "",
        subtitle = "% de primeras consultas según servicio de residencia, ene-jun 2026 (15 especialidades con más citas)",
        x = "% de las primeras consultas de cada especialidad", y = NULL, caption = FUENTE) +
   tema + theme(legend.position = "top", panel.grid.major.y = element_blank())

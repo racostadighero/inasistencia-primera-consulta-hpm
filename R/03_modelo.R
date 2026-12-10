@@ -61,7 +61,7 @@ g <- ggplot(or, aes(x = OR, y = categoria)) +
   scale_x_log10(breaks = c(0.5, 0.75, 1, 1.5, 2, 3), labels = function(x) fmt(x, 2)) +
   facet_grid(grupo ~ ., scales = "free_y", space = "free_y", switch = "y") +
   labs(x = "Odds ratio de inasistencia (escala logarítmica, IC 95%)", y = NULL,
-       title = "Menor ingreso, distancia y juventud aumentan la inasistencia",
+       title = "",
        subtitle = "Modelo logístico de efectos mixtos, ajustado por especialidad",
        caption = FUENTE) +
   tema +
