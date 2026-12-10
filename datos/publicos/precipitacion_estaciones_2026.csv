@@ -1,0 +1,725 @@
+fecha,estacion,precipitacion_mm
+2026-01-01,El Tepual,0.0
+2026-01-02,El Tepual,0.0
+2026-01-03,El Tepual,0.0
+2026-01-04,El Tepual,0.0
+2026-01-05,El Tepual,0.0
+2026-01-06,El Tepual,0.0
+2026-01-07,El Tepual,0.0
+2026-01-08,El Tepual,0.0
+2026-01-09,El Tepual,0.0
+2026-01-10,El Tepual,0.0
+2026-01-11,El Tepual,8.8
+2026-01-12,El Tepual,0.4
+2026-01-13,El Tepual,0.0
+2026-01-14,El Tepual,12.0
+2026-01-15,El Tepual,0.0
+2026-01-16,El Tepual,0.0
+2026-01-17,El Tepual,0.0
+2026-01-18,El Tepual,0.0
+2026-01-19,El Tepual,0.0
+2026-01-20,El Tepual,0.0
+2026-01-21,El Tepual,0.0
+2026-01-22,El Tepual,1.6
+2026-01-23,El Tepual,0.0
+2026-01-24,El Tepual,0.0
+2026-01-25,El Tepual,2.2
+2026-01-26,El Tepual,0.0
+2026-01-27,El Tepual,12.0
+2026-01-28,El Tepual,0.2
+2026-01-29,El Tepual,0.0
+2026-01-30,El Tepual,0.0
+2026-01-31,El Tepual,0.0
+2026-02-01,El Tepual,3.6
+2026-02-02,El Tepual,8.6
+2026-02-03,El Tepual,0.0
+2026-02-04,El Tepual,0.6
+2026-02-05,El Tepual,0.0
+2026-02-06,El Tepual,0.0
+2026-02-07,El Tepual,0.0
+2026-02-08,El Tepual,5.6
+2026-02-09,El Tepual,4.2
+2026-02-10,El Tepual,11.8
+2026-02-11,El Tepual,2.6
+2026-02-12,El Tepual,0.0
+2026-02-13,El Tepual,13.8
+2026-02-14,El Tepual,0.2
+2026-02-15,El Tepual,0.0
+2026-02-16,El Tepual,15.8
+2026-02-17,El Tepual,0.0
+2026-02-18,El Tepual,0.0
+2026-02-19,El Tepual,0.0
+2026-02-20,El Tepual,0.0
+2026-02-21,El Tepual,0.0
+2026-02-22,El Tepual,0.0
+2026-02-23,El Tepual,1.6
+2026-02-24,El Tepual,0.0
+2026-02-25,El Tepual,0.0
+2026-02-26,El Tepual,0.0
+2026-02-27,El Tepual,6.8
+2026-02-28,El Tepual,2.4
+2026-03-01,El Tepual,9.2
+2026-03-02,El Tepual,3.2
+2026-03-03,El Tepual,7.8
+2026-03-04,El Tepual,0.0
+2026-03-05,El Tepual,0.0
+2026-03-06,El Tepual,0.0
+2026-03-07,El Tepual,0.0
+2026-03-08,El Tepual,0.4
+2026-03-09,El Tepual,0.0
+2026-03-10,El Tepual,0.0
+2026-03-11,El Tepual,7.4
+2026-03-12,El Tepual,0.4
+2026-03-13,El Tepual,0.0
+2026-03-14,El Tepual,39.4
+2026-03-15,El Tepual,4.4
+2026-03-16,El Tepual,19.0
+2026-03-17,El Tepual,0.4
+2026-03-18,El Tepual,33.2
+2026-03-19,El Tepual,4.6
+2026-03-20,El Tepual,7.6
+2026-03-21,El Tepual,20.0
+2026-03-22,El Tepual,10.6
+2026-03-23,El Tepual,22.2
+2026-03-24,El Tepual,1.2
+2026-03-25,El Tepual,2.6
+2026-03-26,El Tepual,0.0
+2026-03-27,El Tepual,0.0
+2026-03-28,El Tepual,12.4
+2026-03-29,El Tepual,0.8
+2026-03-30,El Tepual,4.8
+2026-03-31,El Tepual,0.0
+2026-04-01,El Tepual,0.0
+2026-04-02,El Tepual,2.6
+2026-04-03,El Tepual,0.0
+2026-04-04,El Tepual,0.0
+2026-04-05,El Tepual,0.0
+2026-04-06,El Tepual,0.0
+2026-04-07,El Tepual,0.0
+2026-04-08,El Tepual,0.0
+2026-04-09,El Tepual,0.0
+2026-04-10,El Tepual,0.6
+2026-04-11,El Tepual,14.6
+2026-04-12,El Tepual,0.0
+2026-04-13,El Tepual,10.6
+2026-04-14,El Tepual,0.2
+2026-04-15,El Tepual,1.6
+2026-04-16,El Tepual,4.4
+2026-04-17,El Tepual,11.0
+2026-04-18,El Tepual,7.8
+2026-04-19,El Tepual,0.0
+2026-04-20,El Tepual,0.0
+2026-04-21,El Tepual,8.0
+2026-04-22,El Tepual,1.8
+2026-04-23,El Tepual,8.2
+2026-04-24,El Tepual,1.6
+2026-04-25,El Tepual,7.2
+2026-04-26,El Tepual,3.2
+2026-04-27,El Tepual,1.2
+2026-04-28,El Tepual,17.6
+2026-04-29,El Tepual,0.6
+2026-04-30,El Tepual,8.2
+2026-05-01,El Tepual,0.0
+2026-05-02,El Tepual,5.8
+2026-05-03,El Tepual,6.4
+2026-05-04,El Tepual,12.4
+2026-05-05,El Tepual,26.6
+2026-05-06,El Tepual,0.2
+2026-05-07,El Tepual,5.2
+2026-05-08,El Tepual,0.0
+2026-05-09,El Tepual,0.0
+2026-05-10,El Tepual,0.0
+2026-05-11,El Tepual,0.4
+2026-05-12,El Tepual,0.0
+2026-05-13,El Tepual,0.0
+2026-05-14,El Tepual,0.6
+2026-05-15,El Tepual,0.0
+2026-05-16,El Tepual,0.2
+2026-05-17,El Tepual,0.0
+2026-05-18,El Tepual,0.0
+2026-05-19,El Tepual,0.0
+2026-05-20,El Tepual,0.0
+2026-05-21,El Tepual,0.0
+2026-05-22,El Tepual,0.0
+2026-05-23,El Tepual,0.0
+2026-05-24,El Tepual,0.0
+2026-05-25,El Tepual,0.0
+2026-05-26,El Tepual,0.0
+2026-05-27,El Tepual,3.8
+2026-05-28,El Tepual,2.4
+2026-05-29,El Tepual,0.0
+2026-05-30,El Tepual,0.0
+2026-05-31,El Tepual,0.2
+2026-06-01,El Tepual,0.6
+2026-06-02,El Tepual,10.4
+2026-06-03,El Tepual,0.0
+2026-06-04,El Tepual,0.0
+2026-06-05,El Tepual,0.0
+2026-06-06,El Tepual,0.2
+2026-06-07,El Tepual,0.0
+2026-06-08,El Tepual,3.4
+2026-06-09,El Tepual,5.6
+2026-06-10,El Tepual,2.6
+2026-06-11,El Tepual,39.0
+2026-06-12,El Tepual,0.0
+2026-06-13,El Tepual,0.0
+2026-06-14,El Tepual,0.0
+2026-06-15,El Tepual,0.0
+2026-06-16,El Tepual,0.0
+2026-06-17,El Tepual,1.8
+2026-06-18,El Tepual,0.0
+2026-06-19,El Tepual,14.2
+2026-06-20,El Tepual,8.0
+2026-06-21,El Tepual,0.0
+2026-06-22,El Tepual,0.6
+2026-06-23,El Tepual,3.8
+2026-06-24,El Tepual,0.2
+2026-06-25,El Tepual,10.8
+2026-06-26,El Tepual,6.2
+2026-06-27,El Tepual,0.0
+2026-06-28,El Tepual,2.6
+2026-06-29,El Tepual,6.2
+2026-06-30,El Tepual,1.6
+2026-01-01,Mocopulli,0.0
+2026-01-02,Mocopulli,0.0
+2026-01-03,Mocopulli,0.0
+2026-01-04,Mocopulli,0.0
+2026-01-05,Mocopulli,0.0
+2026-01-06,Mocopulli,0.0
+2026-01-07,Mocopulli,0.0
+2026-01-08,Mocopulli,0.0
+2026-01-09,Mocopulli,0.0
+2026-01-10,Mocopulli,0.0
+2026-01-11,Mocopulli,4.4
+2026-01-12,Mocopulli,0.4
+2026-01-13,Mocopulli,9.0
+2026-01-14,Mocopulli,16.0
+2026-01-15,Mocopulli,0.2
+2026-01-16,Mocopulli,0.2
+2026-01-17,Mocopulli,0.0
+2026-01-18,Mocopulli,0.0
+2026-01-19,Mocopulli,0.0
+2026-01-20,Mocopulli,0.0
+2026-01-21,Mocopulli,0.6
+2026-01-22,Mocopulli,0.6
+2026-01-23,Mocopulli,0.2
+2026-01-24,Mocopulli,0.0
+2026-01-25,Mocopulli,1.0
+2026-01-26,Mocopulli,1.6
+2026-01-27,Mocopulli,1.6
+2026-01-28,Mocopulli,1.4
+2026-01-29,Mocopulli,4.6
+2026-01-30,Mocopulli,2.6
+2026-01-31,Mocopulli,0.0
+2026-02-01,Mocopulli,0.6
+2026-02-02,Mocopulli,0.8
+2026-02-03,Mocopulli,0.2
+2026-02-04,Mocopulli,0.0
+2026-02-05,Mocopulli,0.2
+2026-02-06,Mocopulli,0.0
+2026-02-07,Mocopulli,0.0
+2026-02-08,Mocopulli,2.6
+2026-02-09,Mocopulli,8.6
+2026-02-10,Mocopulli,5.0
+2026-02-11,Mocopulli,3.0
+2026-02-12,Mocopulli,0.0
+2026-02-13,Mocopulli,0.0
+2026-02-14,Mocopulli,0.0
+2026-02-15,Mocopulli,0.0
+2026-02-16,Mocopulli,33.8
+2026-02-17,Mocopulli,0.0
+2026-02-18,Mocopulli,0.0
+2026-02-19,Mocopulli,0.0
+2026-02-20,Mocopulli,0.0
+2026-02-21,Mocopulli,0.0
+2026-02-22,Mocopulli,0.0
+2026-02-23,Mocopulli,0.6
+2026-02-24,Mocopulli,0.0
+2026-02-25,Mocopulli,0.0
+2026-02-26,Mocopulli,2.4
+2026-02-27,Mocopulli,42.0
+2026-02-28,Mocopulli,15.0
+2026-03-01,Mocopulli,11.0
+2026-03-02,Mocopulli,7.8
+2026-03-03,Mocopulli,23.0
+2026-03-04,Mocopulli,0.0
+2026-03-05,Mocopulli,0.0
+2026-03-06,Mocopulli,0.0
+2026-03-07,Mocopulli,0.0
+2026-03-08,Mocopulli,4.0
+2026-03-09,Mocopulli,0.6
+2026-03-10,Mocopulli,0.0
+2026-03-11,Mocopulli,4.2
+2026-03-12,Mocopulli,0.4
+2026-03-13,Mocopulli,8.2
+2026-03-14,Mocopulli,41.6
+2026-03-15,Mocopulli,35.0
+2026-03-16,Mocopulli,7.8
+2026-03-17,Mocopulli,50.8
+2026-03-18,Mocopulli,23.8
+2026-03-19,Mocopulli,0.0
+2026-03-20,Mocopulli,2.2
+2026-03-21,Mocopulli,39.2
+2026-03-22,Mocopulli,3.0
+2026-03-23,Mocopulli,19.6
+2026-03-24,Mocopulli,1.4
+2026-03-25,Mocopulli,0.0
+2026-03-26,Mocopulli,0.2
+2026-03-27,Mocopulli,0.0
+2026-03-28,Mocopulli,66.6
+2026-03-29,Mocopulli,1.6
+2026-03-30,Mocopulli,14.6
+2026-03-31,Mocopulli,3.0
+2026-04-01,Mocopulli,0.2
+2026-04-02,Mocopulli,1.6
+2026-04-03,Mocopulli,0.0
+2026-04-04,Mocopulli,0.0
+2026-04-05,Mocopulli,0.0
+2026-04-06,Mocopulli,0.0
+2026-04-07,Mocopulli,0.0
+2026-04-08,Mocopulli,0.0
+2026-04-09,Mocopulli,0.0
+2026-04-10,Mocopulli,0.4
+2026-04-11,Mocopulli,23.6
+2026-04-12,Mocopulli,0.0
+2026-04-13,Mocopulli,46.6
+2026-04-14,Mocopulli,0.0
+2026-04-15,Mocopulli,5.8
+2026-04-16,Mocopulli,6.4
+2026-04-17,Mocopulli,10.6
+2026-04-18,Mocopulli,3.8
+2026-04-19,Mocopulli,0.2
+2026-04-20,Mocopulli,4.0
+2026-04-21,Mocopulli,9.2
+2026-04-22,Mocopulli,2.6
+2026-04-23,Mocopulli,5.8
+2026-04-24,Mocopulli,0.4
+2026-04-25,Mocopulli,1.6
+2026-04-26,Mocopulli,5.8
+2026-04-27,Mocopulli,0.8
+2026-04-28,Mocopulli,21.4
+2026-04-29,Mocopulli,2.2
+2026-04-30,Mocopulli,3.8
+2026-05-01,Mocopulli,0.8
+2026-05-02,Mocopulli,7.4
+2026-05-03,Mocopulli,8.0
+2026-05-04,Mocopulli,3.0
+2026-05-05,Mocopulli,0.0
+2026-05-06,Mocopulli,0.2
+2026-05-07,Mocopulli,2.0
+2026-05-08,Mocopulli,0.4
+2026-05-09,Mocopulli,0.0
+2026-05-10,Mocopulli,0.0
+2026-05-11,Mocopulli,0.0
+2026-05-12,Mocopulli,0.0
+2026-05-13,Mocopulli,0.0
+2026-05-14,Mocopulli,0.0
+2026-05-15,Mocopulli,0.0
+2026-05-16,Mocopulli,0.0
+2026-05-17,Mocopulli,0.0
+2026-05-18,Mocopulli,0.0
+2026-05-19,Mocopulli,0.0
+2026-05-20,Mocopulli,0.0
+2026-05-21,Mocopulli,0.0
+2026-05-22,Mocopulli,0.0
+2026-05-23,Mocopulli,4.6
+2026-05-24,Mocopulli,2.2
+2026-05-25,Mocopulli,0.0
+2026-05-26,Mocopulli,0.0
+2026-05-27,Mocopulli,12.2
+2026-05-28,Mocopulli,15.2
+2026-05-29,Mocopulli,0.2
+2026-05-30,Mocopulli,0.0
+2026-05-31,Mocopulli,0.0
+2026-06-01,Mocopulli,7.6
+2026-06-02,Mocopulli,17.0
+2026-06-03,Mocopulli,0.0
+2026-06-04,Mocopulli,0.0
+2026-06-05,Mocopulli,0.0
+2026-06-06,Mocopulli,0.0
+2026-06-07,Mocopulli,0.0
+2026-06-08,Mocopulli,10.6
+2026-06-09,Mocopulli,3.0
+2026-06-10,Mocopulli,10.2
+2026-06-11,Mocopulli,20.8
+2026-06-12,Mocopulli,0.0
+2026-06-13,Mocopulli,0.0
+2026-06-14,Mocopulli,0.0
+2026-06-15,Mocopulli,0.0
+2026-06-16,Mocopulli,0.0
+2026-06-17,Mocopulli,0.0
+2026-06-18,Mocopulli,0.0
+2026-06-19,Mocopulli,24.6
+2026-06-20,Mocopulli,5.8
+2026-06-21,Mocopulli,0.0
+2026-06-22,Mocopulli,0.0
+2026-06-23,Mocopulli,9.2
+2026-06-24,Mocopulli,0.4
+2026-06-25,Mocopulli,10.0
+2026-06-26,Mocopulli,7.2
+2026-06-27,Mocopulli,0.0
+2026-06-28,Mocopulli,0.0
+2026-06-29,Mocopulli,4.2
+2026-06-30,Mocopulli,0.8
+2026-01-01,Alto Palena,0.0
+2026-01-02,Alto Palena,0.0
+2026-01-03,Alto Palena,0.0
+2026-01-04,Alto Palena,0.0
+2026-01-05,Alto Palena,0.0
+2026-01-06,Alto Palena,0.0
+2026-01-07,Alto Palena,0.0
+2026-01-08,Alto Palena,0.0
+2026-01-09,Alto Palena,0.0
+2026-01-10,Alto Palena,0.0
+2026-01-11,Alto Palena,0.0
+2026-01-12,Alto Palena,0.0
+2026-01-13,Alto Palena,0.0
+2026-01-14,Alto Palena,10.0
+2026-01-15,Alto Palena,0.0
+2026-01-16,Alto Palena,1.0
+2026-01-17,Alto Palena,0.0
+2026-01-18,Alto Palena,0.0
+2026-01-19,Alto Palena,0.0
+2026-01-20,Alto Palena,0.0
+2026-01-21,Alto Palena,7.8
+2026-01-22,Alto Palena,2.2
+2026-01-23,Alto Palena,0.0
+2026-01-24,Alto Palena,0.0
+2026-01-25,Alto Palena,1.4
+2026-01-26,Alto Palena,0.0
+2026-01-27,Alto Palena,6.8
+2026-01-28,Alto Palena,7.4
+2026-01-29,Alto Palena,0.0
+2026-01-30,Alto Palena,0.0
+2026-01-31,Alto Palena,0.0
+2026-02-01,Alto Palena,0.4
+2026-02-02,Alto Palena,7.2
+2026-02-03,Alto Palena,0.0
+2026-02-04,Alto Palena,0.0
+2026-02-05,Alto Palena,0.0
+2026-02-06,Alto Palena,0.0
+2026-02-07,Alto Palena,0.0
+2026-02-08,Alto Palena,0.4
+2026-02-09,Alto Palena,0.4
+2026-02-10,Alto Palena,38.0
+2026-02-11,Alto Palena,0.4
+2026-02-12,Alto Palena,0.0
+2026-02-13,Alto Palena,0.2
+2026-02-14,Alto Palena,0.2
+2026-02-15,Alto Palena,0.0
+2026-02-16,Alto Palena,2.8
+2026-02-17,Alto Palena,0.8
+2026-02-18,Alto Palena,0.0
+2026-02-19,Alto Palena,0.0
+2026-02-20,Alto Palena,0.0
+2026-02-21,Alto Palena,0.0
+2026-02-22,Alto Palena,0.2
+2026-02-23,Alto Palena,10.4
+2026-02-24,Alto Palena,0.0
+2026-02-25,Alto Palena,0.0
+2026-02-26,Alto Palena,0.0
+2026-02-27,Alto Palena,19.0
+2026-02-28,Alto Palena,4.0
+2026-03-01,Alto Palena,14.6
+2026-03-02,Alto Palena,1.0
+2026-03-03,Alto Palena,26.6
+2026-03-04,Alto Palena,0.2
+2026-03-05,Alto Palena,0.0
+2026-03-06,Alto Palena,0.0
+2026-03-07,Alto Palena,0.0
+2026-03-08,Alto Palena,0.4
+2026-03-09,Alto Palena,0.2
+2026-03-10,Alto Palena,0.0
+2026-03-11,Alto Palena,0.0
+2026-03-12,Alto Palena,0.0
+2026-03-13,Alto Palena,0.0
+2026-03-14,Alto Palena,53.0
+2026-03-15,Alto Palena,8.2
+2026-03-16,Alto Palena,28.0
+2026-03-17,Alto Palena,2.0
+2026-03-18,Alto Palena,5.2
+2026-03-19,Alto Palena,0.0
+2026-03-20,Alto Palena,0.0
+2026-03-21,Alto Palena,3.2
+2026-03-22,Alto Palena,0.0
+2026-03-23,Alto Palena,30.2
+2026-03-24,Alto Palena,2.4
+2026-03-25,Alto Palena,0.4
+2026-03-26,Alto Palena,0.0
+2026-03-27,Alto Palena,0.0
+2026-03-28,Alto Palena,12.4
+2026-03-29,Alto Palena,2.2
+2026-03-30,Alto Palena,15.0
+2026-03-31,Alto Palena,0.6
+2026-04-01,Alto Palena,0.0
+2026-04-02,Alto Palena,6.6
+2026-04-03,Alto Palena,0.0
+2026-04-04,Alto Palena,0.0
+2026-04-05,Alto Palena,0.0
+2026-04-06,Alto Palena,0.0
+2026-04-07,Alto Palena,0.0
+2026-04-08,Alto Palena,0.0
+2026-04-09,Alto Palena,0.0
+2026-04-10,Alto Palena,0.0
+2026-04-11,Alto Palena,13.4
+2026-04-12,Alto Palena,0.0
+2026-04-13,Alto Palena,6.6
+2026-04-14,Alto Palena,0.0
+2026-04-15,Alto Palena,0.0
+2026-04-16,Alto Palena,1.8
+2026-04-17,Alto Palena,3.4
+2026-04-18,Alto Palena,7.2
+2026-04-19,Alto Palena,0.4
+2026-04-20,Alto Palena,0.0
+2026-04-21,Alto Palena,3.6
+2026-04-22,Alto Palena,0.4
+2026-04-23,Alto Palena,9.8
+2026-04-24,Alto Palena,0.0
+2026-04-25,Alto Palena,10.8
+2026-04-26,Alto Palena,0.4
+2026-04-27,Alto Palena,0.0
+2026-04-28,Alto Palena,25.2
+2026-04-29,Alto Palena,0.0
+2026-04-30,Alto Palena,0.0
+2026-05-01,Alto Palena,
+2026-05-02,Alto Palena,
+2026-05-03,Alto Palena,
+2026-05-04,Alto Palena,9.4
+2026-05-05,Alto Palena,0.0
+2026-05-06,Alto Palena,0.0
+2026-05-07,Alto Palena,0.0
+2026-05-08,Alto Palena,0.0
+2026-05-09,Alto Palena,0.2
+2026-05-10,Alto Palena,0.0
+2026-05-11,Alto Palena,0.1
+2026-05-12,Alto Palena,0.0
+2026-05-13,Alto Palena,0.0
+2026-05-14,Alto Palena,0.0
+2026-05-15,Alto Palena,0.0
+2026-05-16,Alto Palena,0.0
+2026-05-17,Alto Palena,0.2
+2026-05-18,Alto Palena,0.0
+2026-05-19,Alto Palena,0.0
+2026-05-20,Alto Palena,0.0
+2026-05-21,Alto Palena,0.0
+2026-05-22,Alto Palena,0.0
+2026-05-23,Alto Palena,0.0
+2026-05-24,Alto Palena,0.2
+2026-05-25,Alto Palena,0.0
+2026-05-26,Alto Palena,0.0
+2026-05-27,Alto Palena,0.0
+2026-05-28,Alto Palena,4.0
+2026-05-29,Alto Palena,0.0
+2026-05-30,Alto Palena,0.0
+2026-05-31,Alto Palena,0.0
+2026-06-01,Alto Palena,5.0
+2026-06-02,Alto Palena,8.0
+2026-06-03,Alto Palena,0.2
+2026-06-04,Alto Palena,0.0
+2026-06-05,Alto Palena,0.6
+2026-06-06,Alto Palena,0.0
+2026-06-07,Alto Palena,0.0
+2026-06-08,Alto Palena,0.0
+2026-06-09,Alto Palena,3.4
+2026-06-10,Alto Palena,13.4
+2026-06-11,Alto Palena,44.4
+2026-06-12,Alto Palena,0.2
+2026-06-13,Alto Palena,0.0
+2026-06-14,Alto Palena,0.0
+2026-06-15,Alto Palena,0.0
+2026-06-16,Alto Palena,0.0
+2026-06-17,Alto Palena,0.8
+2026-06-18,Alto Palena,0.0
+2026-06-19,Alto Palena,21.2
+2026-06-20,Alto Palena,5.6
+2026-06-21,Alto Palena,0.0
+2026-06-22,Alto Palena,0.0
+2026-06-23,Alto Palena,0.8
+2026-06-24,Alto Palena,0.0
+2026-06-25,Alto Palena,0.4
+2026-06-26,Alto Palena,0.2
+2026-06-27,Alto Palena,0.0
+2026-06-28,Alto Palena,0.0
+2026-06-29,Alto Palena,1.0
+2026-06-30,Alto Palena,1.6
+2026-01-01,Cañal Bajo,0.0
+2026-01-02,Cañal Bajo,0.0
+2026-01-03,Cañal Bajo,0.0
+2026-01-04,Cañal Bajo,0.0
+2026-01-05,Cañal Bajo,0.0
+2026-01-06,Cañal Bajo,0.0
+2026-01-07,Cañal Bajo,0.0
+2026-01-08,Cañal Bajo,0.0
+2026-01-09,Cañal Bajo,0.0
+2026-01-10,Cañal Bajo,0.0
+2026-01-11,Cañal Bajo,8.0
+2026-01-12,Cañal Bajo,0.0
+2026-01-13,Cañal Bajo,0.0
+2026-01-14,Cañal Bajo,0.2
+2026-01-15,Cañal Bajo,0.0
+2026-01-16,Cañal Bajo,0.0
+2026-01-17,Cañal Bajo,0.0
+2026-01-18,Cañal Bajo,0.0
+2026-01-19,Cañal Bajo,0.0
+2026-01-20,Cañal Bajo,0.0
+2026-01-21,Cañal Bajo,0.0
+2026-01-22,Cañal Bajo,0.0
+2026-01-23,Cañal Bajo,0.0
+2026-01-24,Cañal Bajo,0.0
+2026-01-25,Cañal Bajo,0.0
+2026-01-26,Cañal Bajo,0.0
+2026-01-27,Cañal Bajo,1.6
+2026-01-28,Cañal Bajo,0.0
+2026-01-29,Cañal Bajo,0.0
+2026-01-30,Cañal Bajo,5.0
+2026-01-31,Cañal Bajo,0.0
+2026-02-01,Cañal Bajo,0.2
+2026-02-02,Cañal Bajo,8.8
+2026-02-03,Cañal Bajo,1.4
+2026-02-04,Cañal Bajo,0.0
+2026-02-05,Cañal Bajo,0.0
+2026-02-06,Cañal Bajo,0.0
+2026-02-07,Cañal Bajo,0.0
+2026-02-08,Cañal Bajo,2.6
+2026-02-09,Cañal Bajo,0.0
+2026-02-10,Cañal Bajo,8.0
+2026-02-11,Cañal Bajo,0.2
+2026-02-12,Cañal Bajo,0.4
+2026-02-13,Cañal Bajo,0.2
+2026-02-14,Cañal Bajo,0.0
+2026-02-15,Cañal Bajo,0.0
+2026-02-16,Cañal Bajo,0.0
+2026-02-17,Cañal Bajo,0.0
+2026-02-18,Cañal Bajo,0.0
+2026-02-19,Cañal Bajo,0.0
+2026-02-20,Cañal Bajo,0.0
+2026-02-21,Cañal Bajo,0.0
+2026-02-22,Cañal Bajo,0.0
+2026-02-23,Cañal Bajo,0.0
+2026-02-24,Cañal Bajo,0.0
+2026-02-25,Cañal Bajo,0.0
+2026-02-26,Cañal Bajo,0.0
+2026-02-27,Cañal Bajo,1.4
+2026-02-28,Cañal Bajo,6.2
+2026-03-01,Cañal Bajo,9.8
+2026-03-02,Cañal Bajo,0.2
+2026-03-03,Cañal Bajo,5.8
+2026-03-04,Cañal Bajo,0.0
+2026-03-05,Cañal Bajo,0.0
+2026-03-06,Cañal Bajo,0.0
+2026-03-07,Cañal Bajo,0.0
+2026-03-08,Cañal Bajo,0.4
+2026-03-09,Cañal Bajo,0.0
+2026-03-10,Cañal Bajo,0.0
+2026-03-11,Cañal Bajo,0.6
+2026-03-12,Cañal Bajo,0.0
+2026-03-13,Cañal Bajo,0.0
+2026-03-14,Cañal Bajo,26.2
+2026-03-15,Cañal Bajo,8.6
+2026-03-16,Cañal Bajo,12.0
+2026-03-17,Cañal Bajo,0.0
+2026-03-18,Cañal Bajo,43.6
+2026-03-19,Cañal Bajo,1.8
+2026-03-20,Cañal Bajo,1.6
+2026-03-21,Cañal Bajo,27.4
+2026-03-22,Cañal Bajo,2.4
+2026-03-23,Cañal Bajo,7.4
+2026-03-24,Cañal Bajo,1.6
+2026-03-25,Cañal Bajo,0.2
+2026-03-26,Cañal Bajo,0.0
+2026-03-27,Cañal Bajo,0.0
+2026-03-28,Cañal Bajo,0.0
+2026-03-29,Cañal Bajo,1.2
+2026-03-30,Cañal Bajo,1.6
+2026-03-31,Cañal Bajo,0.2
+2026-04-01,Cañal Bajo,0.0
+2026-04-02,Cañal Bajo,0.2
+2026-04-03,Cañal Bajo,0.0
+2026-04-04,Cañal Bajo,0.0
+2026-04-05,Cañal Bajo,0.0
+2026-04-06,Cañal Bajo,0.0
+2026-04-07,Cañal Bajo,0.0
+2026-04-08,Cañal Bajo,0.0
+2026-04-09,Cañal Bajo,0.0
+2026-04-10,Cañal Bajo,0.0
+2026-04-11,Cañal Bajo,0.0
+2026-04-12,Cañal Bajo,0.2
+2026-04-13,Cañal Bajo,6.6
+2026-04-14,Cañal Bajo,4.0
+2026-04-15,Cañal Bajo,0.0
+2026-04-16,Cañal Bajo,7.8
+2026-04-17,Cañal Bajo,15.2
+2026-04-18,Cañal Bajo,14.2
+2026-04-19,Cañal Bajo,0.0
+2026-04-20,Cañal Bajo,0.0
+2026-04-21,Cañal Bajo,0.0
+2026-04-22,Cañal Bajo,0.0
+2026-04-23,Cañal Bajo,0.8
+2026-04-24,Cañal Bajo,0.6
+2026-04-25,Cañal Bajo,1.6
+2026-04-26,Cañal Bajo,3.8
+2026-04-27,Cañal Bajo,1.8
+2026-04-28,Cañal Bajo,10.2
+2026-04-29,Cañal Bajo,0.0
+2026-04-30,Cañal Bajo,0.4
+2026-05-01,Cañal Bajo,0.0
+2026-05-02,Cañal Bajo,4.4
+2026-05-03,Cañal Bajo,3.0
+2026-05-04,Cañal Bajo,16.6
+2026-05-05,Cañal Bajo,43.4
+2026-05-06,Cañal Bajo,0.8
+2026-05-07,Cañal Bajo,1.6
+2026-05-08,Cañal Bajo,0.0
+2026-05-09,Cañal Bajo,0.0
+2026-05-10,Cañal Bajo,0.0
+2026-05-11,Cañal Bajo,0.0
+2026-05-12,Cañal Bajo,0.0
+2026-05-13,Cañal Bajo,0.0
+2026-05-14,Cañal Bajo,0.0
+2026-05-15,Cañal Bajo,0.0
+2026-05-16,Cañal Bajo,0.0
+2026-05-17,Cañal Bajo,0.0
+2026-05-18,Cañal Bajo,0.0
+2026-05-19,Cañal Bajo,0.0
+2026-05-20,Cañal Bajo,0.0
+2026-05-21,Cañal Bajo,0.0
+2026-05-22,Cañal Bajo,0.0
+2026-05-23,Cañal Bajo,0.2
+2026-05-24,Cañal Bajo,0.4
+2026-05-25,Cañal Bajo,0.2
+2026-05-26,Cañal Bajo,0.0
+2026-05-27,Cañal Bajo,3.6
+2026-05-28,Cañal Bajo,0.4
+2026-05-29,Cañal Bajo,0.2
+2026-05-30,Cañal Bajo,0.1
+2026-05-31,Cañal Bajo,0.0
+2026-06-01,Cañal Bajo,0.4
+2026-06-02,Cañal Bajo,3.4
+2026-06-03,Cañal Bajo,0.0
+2026-06-04,Cañal Bajo,0.0
+2026-06-05,Cañal Bajo,0.0
+2026-06-06,Cañal Bajo,0.0
+2026-06-07,Cañal Bajo,0.2
+2026-06-08,Cañal Bajo,4.2
+2026-06-09,Cañal Bajo,14.2
+2026-06-10,Cañal Bajo,2.4
+2026-06-11,Cañal Bajo,33.0
+2026-06-12,Cañal Bajo,0.0
+2026-06-13,Cañal Bajo,0.0
+2026-06-14,Cañal Bajo,0.0
+2026-06-15,Cañal Bajo,0.0
+2026-06-16,Cañal Bajo,0.0
+2026-06-17,Cañal Bajo,0.2
+2026-06-18,Cañal Bajo,0.8
+2026-06-19,Cañal Bajo,7.5
+2026-06-20,Cañal Bajo,6.6
+2026-06-21,Cañal Bajo,0.6
+2026-06-22,Cañal Bajo,0.2
+2026-06-23,Cañal Bajo,1.6
+2026-06-24,Cañal Bajo,0.2
+2026-06-25,Cañal Bajo,10.6
+2026-06-26,Cañal Bajo,5.0
+2026-06-27,Cañal Bajo,0.0
+2026-06-28,Cañal Bajo,2.0
+2026-06-29,Cañal Bajo,1.4
+2026-06-30,Cañal Bajo,2.4

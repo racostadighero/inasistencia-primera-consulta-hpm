@@ -1,0 +1,29 @@
+# La base de datos NO se publica
+datos/privados/*
+!datos/privados/LEEME.md
+*.xlsx
+*.xls
+
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Sistema
+.DS_Store
+~$*
+
+# Quarto
+.quarto/
+*_files/
+
+# Resultados derivados de la base: no se publican.
+# Se regeneran al ejecutar el código (ejecutar_todo.R o analisis.qmd).
+salidas/*
+!salidas/LEEME.md
+analisis.html
+presentacion/*.html
+presentacion/*.pptx
+presentacion/presentacion.qmd
+presentacion/estilo.scss

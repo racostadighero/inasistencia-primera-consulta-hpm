@@ -1,0 +1,134 @@
+---
+title: "¿Quién pierde su primera consulta?"
+subtitle: "Cuaderno de análisis · Hospital de Puerto Montt, enero a junio de 2026"
+author: "Roberto Acosta Dighero · Departamento de Salud Pública, USS"
+lang: es
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    code-fold: true
+    embed-resources: true
+    theme: cosmo
+execute:
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: configuracion
+#| include: false
+source("R/00_configuracion.R")
+leer <- function(x) read.csv(file.path(DIR_TAB, x))
+tabla <- function(x) knitr::kable(x, format.args = list(decimal.mark = ",", big.mark = "."))
+```
+
+::: {.callout-warning}
+Base simulada con tendencias reales del Hospital de Puerto Montt. Las cifras son un ejercicio metodológico, no indicadores oficiales. La base no se publica.
+:::
+
+# 1. Selección de la base
+
+```{r}
+#| label: preparar
+source("R/01_preparar_base.R", local = new.env())
+tabla(leer("01_flujo_seleccion.csv"))
+```
+
+La base completa mezcla tipos de atención: las citas de control tienen 92 % de inasistencia y las teleconsultas 100 %, por la forma de registro. Se analizan solo las primeras consultas.
+
+# 2. ¿Quién falta?
+
+```{r}
+#| label: descriptivo
+source("R/02_descriptivo.R", local = new.env())
+```
+
+## Tramo de FONASA
+
+![](salidas/figuras/02_nsp_tramo_fonasa.png)
+
+## Territorio
+
+![](salidas/figuras/02_nsp_territorio.png)
+
+## Edad
+
+![](salidas/figuras/02_nsp_edad.png)
+
+## Especialidad
+
+![](salidas/figuras/02_nsp_especialidad.png)
+
+# 3. Modelo ajustado
+
+Regresión logística de efectos mixtos: tramo de FONASA, edad, sexo y territorio, con un intercepto aleatorio por especialidad.
+
+```{r}
+#| label: modelo
+source("R/03_modelo.R", local = new.env())
+tabla(leer("03_modelo_or.csv")[, c("grupo", "categoria", "OR", "ic_inf", "ic_sup", "p")])
+```
+
+![](salidas/figuras/03_modelo_or.png)
+
+# 4. Territorio: pobreza y distancia
+
+```{r}
+#| label: territorio
+source("R/04_territorio.R", local = new.env())
+tabla(head(leer("04_nsp_comuna.csv"), 18))
+```
+
+![](salidas/figuras/04_mapa_nsp_comuna.png)
+
+![](salidas/figuras/04_nsp_distancia.png)
+
+![](salidas/figuras/04_nsp_pobreza.png)
+
+**Modelo multinivel (persona y comuna):**
+
+```{r}
+#| label: multinivel
+tabla(leer("04_modelo_multinivel_or.csv"))
+```
+
+# 5. Exploratorio: lluvia
+
+::: {.callout-note}
+Análisis exploratorio. Cada comuna usa la estación de la Dirección Meteorológica más cercana (El Tepual, Mocopulli, Alto Palena o Cañal Bajo; Chaitén y Futaleufú no tienen estación publicada); CR2MET aún no cubre 2026. El período no incluye el invierno más lluvioso y hay pocos días de lluvia intensa, así que los intervalos serán amplios.
+:::
+
+```{r}
+#| label: lluvia
+source("R/05_lluvia.R", local = new.env())
+if (file.exists(file.path(DIR_TAB, "05_modelo_lluvia_or.csv"))) tabla(leer("05_modelo_lluvia_or.csv"))
+```
+
+```{r}
+#| label: lluvia-figura
+#| echo: false
+#| results: asis
+if (file.exists("salidas/figuras/05_nsp_lluvia_zona.png")) cat("![](salidas/figuras/05_nsp_lluvia_zona.png)")
+```
+
+# 6. Uso de la oferta según servicio de salud
+
+::: {.callout-note}
+Compara a los pacientes según el servicio de salud de su comuna: Reloncaví (provincias de Llanquihue y Palena), Chiloé y Osorno. Las tasas usan la población del Censo 2024 y cubren un semestre. Chiloé y Osorno tienen sus propios hospitales de especialidad, así que estas cifras miden cuánto dependen del Hospital de Puerto Montt, no cuánta especialidad reciben en total.
+:::
+
+```{r}
+#| label: servicios
+source("R/06_servicios.R", local = new.env())
+tabla(leer("06_servicios_resumen.csv"))
+tabla(leer("06_modelo_servicio_or.csv"))
+tabla(leer("06_oferta_especialidad_servicio.csv"))
+```
+
+![](salidas/figuras/06_nsp_servicio.png)
+
+![](salidas/figuras/06_especialidades_derivacion.png)
+
+![](salidas/figuras/06_tasa_servicio_especialidad.png)
+
