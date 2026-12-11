@@ -2,7 +2,8 @@
 
 **Inasistencia y equidad en la atención ambulatoria del Hospital de Puerto Montt**
 
-Charla magistral · Jornada de Investigación · Departamento de Salud Pública, Universidad San Sebastián
+Charla magistral | Jornada de Vinculación con el Medio | Departamento de Salud Pública, Universidad San Sebastián. 
+
 Roberto Acosta Dighero
 
 ---
